@@ -239,7 +239,7 @@ main:focus { outline: none; }
 .hero-role .amp { font-style: italic; }
 .hero .lead { margin-bottom: 2rem; }
 
-.graph { width: 100%; max-width: 540px; height: auto; margin-inline: auto; display: block; overflow: visible; }
+.graph { width: 100%; max-width: 540px; height: auto; margin-inline: auto; display: block; overflow: visible; background: var(--bg); }
 .g-edges line { stroke: var(--line-strong); stroke-width: 1.6; }
 .g-edges .faint { stroke-dasharray: 4 6; opacity: .8; }
 .g-node { cursor: pointer; text-decoration: none; }
@@ -251,8 +251,8 @@ main:focus { outline: none; }
 .g-core circle { fill: var(--ink); stroke: none; }
 .g-core text { fill: var(--bg); font: 700 20px var(--display-font); }
 .g-num { font: 600 13px var(--mono); fill: var(--accent); pointer-events: none; }
-.g-label { font: 600 16px var(--sans); fill: var(--ink); }
-.g-sublabel { font: 500 13px var(--sans); fill: var(--muted); }
+.g-label { font: 600 16px var(--sans); fill: var(--ink); stroke: var(--bg); stroke-width: 4px; paint-order: stroke; stroke-linejoin: round; }
+.g-sublabel { font: 500 13px var(--sans); fill: var(--muted); stroke: var(--bg); stroke-width: 3px; paint-order: stroke; stroke-linejoin: round; }
 .g-dot { fill: var(--line-strong); }
 
 .doors {
