@@ -21,7 +21,7 @@ nav-label: About
 <h2>Colophon</h2>
 <ul>
 <li>Built with TiddlyWiki 5.3.8 and no other libraries.</li>
-<li>Light and dark themes follow your system setting.</li>
+<li>Light and dark themes follow your system setting until you pick one with the button in the header; it remembers your choice.</li>
 <li>Keyboard navigation, visible focus, and reduced-motion support.</li>
 <li>Videos load from youtube-nocookie.com. Project screenshots load from their GitHub repositories.</li>
 <li>No analytics and no tracking scripts.</li>

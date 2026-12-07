@@ -2,7 +2,7 @@ title: View/media
 nav-label: Media
 
 <header class="page-head wrap">
-<span class="bignum" aria-hidden="true">03</span>
+<span class="bignum" aria-hidden="true">04</span>
 <p class="eyebrow">Generative Audio-Visual Workflows</p>
 <h1 class="h-xl">Multimedia <span class="soft">&amp; Content Generation Pipelines</span></h1>
 <p class="lead">A series of experimental AI music videos and multimedia pieces exploring narrative design, pacing, and multi-modal alignment.</p>

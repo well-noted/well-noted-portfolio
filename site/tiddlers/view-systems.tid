@@ -45,7 +45,7 @@ nav-label: Systems
 <div class="project-art">
 <div class="logo-tile"><$image source="Logo/Logos" alt="Logos logo"/></div>
 <p class="tile-cap">Desktop app, written in Rust</p>
-<p class="chips"><span class="chip">v0.0.0</span><span class="chip">Under active development</span><span class="chip">Tested on Windows so far</span></p>
+<p class="chips"><span class="chip">v0.0.0</span><span class="chip">Under active development</span><span class="chip">Tested on Windows, Mac, and Linux</span></p>
 </div>
 <div class="project-body">
 <p class="eyebrow">Project 02</p>
@@ -83,9 +83,9 @@ nav-label: Systems
 <section class="workshop wrap" aria-labelledby="workshop-h">
 <h2 id="workshop-h">Also in the workshop</h2>
 <div class="minis">
-<div class="mini"><strong>NoteStreams</strong><p>A TiddlyWiki second brain on MultiWikiServer, with a structured tiddler taxonomy and an agent interface through MCP.</p></div>
-<div class="mini"><strong>Substrate &amp; Milieu</strong><p>Tools that let AI agents work directly on tiddlers, so a wiki can be the shared workspace.</p></div>
-<div class="mini"><strong>MASTOC-LLM</strong><p>Research in progress: LLM agents replace the rule-based decisions in an agent-based commons model, through a Python bridge that works with Anthropic, OpenAI, Gemini, and local models. A 2,140-run baseline sweep is labeled preliminary. <a href="https://github.com/well-noted/MASTOC-LLM" target="_blank" rel="noopener">Repository</a></p></div>
-<div class="mini"><strong>scientific-voice skill</strong><p>A skill file that encodes an academic writing style so AI agents can reuse it.</p></div>
+<div class="mini"><strong>NoteStreams</strong><p>The package name for all of my TiddlyWiki plugins, WikiSage among them, and the second brain they are built around: a wiki on MultiWikiServer with a structured tiddler taxonomy and an agent interface through MCP. It includes Substrate and Milieu, tools that let AI agents work directly on tiddlers, so a wiki can be the shared workspace.</p></div>
+<div class="mini"><strong>BatchWise</strong><p>An open-source Android meal-prep planner with per-person macro balancing, flexible eating days, batch cook mode, inventory, and multi-store shopping lists. An optional self-hosted server lets AI agents plan, cook along, and shop through MCP or REST. In development. <a href="https://github.com/well-noted/BatchWise" target="_blank" rel="noopener">Repository</a></p></div>
+<div class="mini"><strong>SleepWell</strong><p>A simple, ad-free sleep timer for Android. Set it on a dial, and it fades the sound out, pauses any player, and can lock the phone. It requests no network access and has no analytics. MIT license. <a href="https://github.com/well-noted/SleepWell" target="_blank" rel="noopener">Repository</a></p></div>
+<div class="mini"><strong>Agent-based modeling research</strong><p>Three models on real places, each with a live page, and a branch where language models play the agents. <a href="#research">Open the research page</a></p></div>
 </div>
 </section>

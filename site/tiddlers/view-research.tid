@@ -1,0 +1,143 @@
+title: View/research
+nav-label: ABM Research
+
+<header class="page-head wrap">
+<span class="bignum" aria-hidden="true">02</span>
+<p class="eyebrow">Research</p>
+<h1 class="h-xl">Agent-Based Modeling <span class="soft">Research</span></h1>
+<p class="lead">Models of people, land, and weather, built on real places and published with their code and their results, including the ones that came out the wrong way.</p>
+<p class="register">Research register</p>
+</header>
+
+<section class="wrap research-intro">
+<p>The first three models run in NetLogo 7.0.4 and in <a href="#systems/logos">Logos</a>, my modeling environment. Each is built on a real place and on published studies or historical records, and each has a repository with the model, its data, and its analysis, plus a project page. The fourth is a branch of the same work in which the agents are language models.</p>
+</section>
+
+<article class="project wrap" id="dust-bowl">
+<div class="project-art">
+<figure class="model-tile"><img src="https://raw.githubusercontent.com/well-noted/dust-bowl-abm/main/info/dust-storm-run.gif" alt="A NetLogo run of the Morton County model: brown clouds of soil blow across the map during the dust storms of October 1935 to April 1936." loading="lazy"/></figure>
+<p class="tile-cap">Morton County, Kansas, 1930 to 1940</p>
+<p class="chips"><span class="chip">v1.0.1</span><span class="chip">GPL v3 or later</span><span class="chip">NetLogo 7.0.4</span></p>
+</div>
+<div class="project-body">
+<p class="eyebrow">Model 01</p>
+<h2 class="h-lg">Dust Bowl</h2>
+<p class="subhead">Wheat farm families on a real 12-mile square</p>
+<blockquote class="pull">
+<p class="label">Question</p>
+<p class="pull-text">What did the wind take from the plowed land of the High Plains in the 1930s, where did it go, and how did that, with drought, wheat prices, debt, and the New Deal, drive families to hold on, plow more, conserve, or leave?</p>
+</blockquote>
+<div class="rows">
+<div class="row">
+<p class="row-label">Model</p>
+<p class="row-text">79 farm families on a real window of Morton County, in the southwest corner of Kansas. One tick is a month and one patch is 40 acres. Wind lifts soil from plowed fields and lays it down downwind, and families that can no longer carry their debt leave. The Info tab says what is real, what is drawn, and what is assumed.</p>
+</div>
+<div class="row">
+<p class="row-label">What it found</p>
+<p class="row-text">In one run (seed 1935, default settings) nine families left. Across seven behavior paradigms, with 30 matched seeds each, the mean number who left by month 120 runs from 2.9 to 16.2, and the model's results are set beside the census records. With soil conservation and shelterbelts on, the same seed still leaves 70 of the 79 families farming, exactly as it does with them off.</p>
+</div>
+</div>
+<p class="links">
+<a class="btn" href="https://well-noted.github.io/dust-bowl-abm/" target="_blank" rel="noopener">Project page</a>
+<a class="btn btn-ghost" href="https://github.com/well-noted/dust-bowl-abm" target="_blank" rel="noopener">github.com/well-noted/dust-bowl-abm</a>
+</p>
+</div>
+</article>
+
+<article class="project flip wrap" id="corded-ware">
+<div class="project-art">
+<figure class="model-tile"><img src="https://raw.githubusercontent.com/well-noted/corded-ware-abm/main/info/three-endings.png" alt="The Bohemian basin at 2475 BCE under three mechanisms: takeover, out-migration, and drift. Blue houses are the R1a-M417 line." loading="lazy"/></figure>
+<p class="tile-cap">Bohemia, 2900 to 2300 BCE</p>
+<p class="chips"><span class="chip">v1.0.0</span><span class="chip">GPL v3 or later</span><span class="chip">NetLogo 7.0.4</span></p>
+</div>
+<div class="project-body">
+<p class="eyebrow">Model 02</p>
+<h2 class="h-lg">Corded Ware</h2>
+<p class="subhead">Households, graves, and patrilines</p>
+<blockquote class="pull">
+<p class="label">Question</p>
+<p class="pull-text">How could the father-to-son lines of Corded Ware herders narrow to almost one lineage, and could the graves tell us which way it happened?</p>
+</blockquote>
+<div class="rows">
+<div class="row">
+<p class="row-label">Model</p>
+<p class="row-text">Herding households in an invented Bohemian river basin, each a family line passed from father to son, with wives marrying in, funeral feasts, trade, and burial with goods. It runs three mechanisms side by side (takeover, out-migration, and drift) and scores every simulated grave the way Nørtoft and Rohrlach (2026) score real ones.</p>
+</div>
+<div class="row">
+<p class="row-label">What it found</p>
+<p class="row-text">From 20 seeded runs of each mechanism: the R1a-M417 line reaches 90% of the men by 2475 BCE in all 20 out-migration runs, in 13 takeover runs, and in none under drift. Richer graves for the newcomers do not prove a takeover: they were clearly richer in 15 out-migration runs but only 7 takeover runs.</p>
+</div>
+</div>
+<p class="links">
+<a class="btn" href="https://well-noted.github.io/corded-ware-abm/" target="_blank" rel="noopener">Project page</a>
+<a class="btn btn-ghost" href="https://github.com/well-noted/corded-ware-abm" target="_blank" rel="noopener">github.com/well-noted/corded-ware-abm</a>
+</p>
+</div>
+</article>
+
+<article class="project wrap" id="heatwave-fires">
+<div class="project-art">
+<figure class="model-tile"><img src="https://raw.githubusercontent.com/well-noted/heatwave-fires-abm/main/info/near-miss.gif" alt="An animation of the 1941 lightning fires on British Columbia's North Shore under 2021 weather: fires run in the afternoons and stall at night." loading="lazy"/></figure>
+<p class="tile-cap">British Columbia, 1941 and 2021</p>
+<p class="chips"><span class="chip">v1.0.0</span><span class="chip">GPL v3 or later</span><span class="chip">NetLogo 7.0.4</span></p>
+</div>
+<div class="project-body">
+<p class="eyebrow">Model 03</p>
+<h2 class="h-lg">Heatwave Fires</h2>
+<p class="subhead">Two record heatwaves, one swappable weather</p>
+<blockquote class="pull">
+<p class="label">Question</p>
+<p class="pull-text">In 1941 the fires near Vancouver went out within days. In 2021 the fire at Lytton destroyed the village. How much of the difference was the weather after the heat?</p>
+</blockquote>
+<div class="rows">
+<div class="row">
+<p class="row-label">Model</p>
+<p class="row-text">Fire spread, hour by hour, on the real ground of both places at 100 m to a patch, under each summer's real weather (ERA5), built on Anderson and Chartrand (2026) and the Canadian fire behavior and weather systems. It lets you swap the weather: the 1941 lightning under 2021 weather, and the reverse. It is a teaching and research model, not a fire forecast.</p>
+</div>
+<div class="row">
+<p class="row-label">What it found</p>
+<p class="row-text">Every claim was fixed in advance and is reported as it came out. The weather after the heat did decide how much burned, but the other way round from the claim: the 1941 lightning burned a median 5,798 ha under 1941 weather and 2,356 ha under 2021 weather, a ratio of 0.40 where the claim was at least 5. The README says plainly that this is a finding about these weather series and this model, to be checked against the mapped fires.</p>
+</div>
+</div>
+<p class="links">
+<a class="btn" href="https://well-noted.github.io/heatwave-fires-abm/" target="_blank" rel="noopener">Project page</a>
+<a class="btn btn-ghost" href="https://github.com/well-noted/heatwave-fires-abm" target="_blank" rel="noopener">github.com/well-noted/heatwave-fires-abm</a>
+</p>
+</div>
+</article>
+
+<section class="branch wrap" id="gabm" aria-labelledby="gabm-h">
+<p class="eyebrow">A branch of the same work</p>
+<h2 id="gabm-h" class="h-lg">Generative agent-based modeling</h2>
+<p class="lead">The models above give agents rules. This branch gives them language.</p>
+</section>
+
+<article class="project flip wrap" id="mastoc-llm">
+<div class="project-art">
+<figure class="model-tile"><img src="https://raw.githubusercontent.com/well-noted/MASTOC-LLM/main/assets/mastoc_demo.gif" alt="A MASTOC-LLM simulation: language-model herders deciding whether to add, keep, or remove a cow on a shared grassland." loading="lazy"/></figure>
+<p class="tile-cap">Research in progress</p>
+<p class="chips"><span class="chip">Extends MASTOC v1.1.0</span><span class="chip">Results are preliminary</span></p>
+</div>
+<div class="project-body">
+<p class="eyebrow">Branch</p>
+<h2 class="h-lg">MASTOC-LLM</h2>
+<p class="subhead">Tragedy of the commons with language-model agents</p>
+<blockquote class="pull">
+<p class="label">Question</p>
+<p class="pull-text">Do Ostrom-style commons institutions (norms, coordination, sanctioning) emerge on their own from language-capable agents under resource pressure?</p>
+</blockquote>
+<div class="rows">
+<div class="row">
+<p class="row-label">Model</p>
+<p class="row-text">An extension of Schindler's MASTOC commons model (2013), in which each herder is a language model. It reads the state of the shared grassland, sees what its neighbors did, recalls a rolling memory of earlier rounds, and talks with them before it adds, keeps, or removes a cow. A Python bridge connects the agents to Anthropic, OpenAI, Gemini, or local models, with the model chosen per agent.</p>
+</div>
+<div class="row">
+<p class="row-label">What it found so far</p>
+<p class="row-text">A 2,140-run baseline sweep (107 conditions, 20 replications each) is labeled preliminary. The collapses so far fall into four patterns: cooperative paralysis, defection cascade, overshoot-panic, and hybrid architecture failure. The hypotheses about thresholds, memory, and communication are proposed, not yet run.</p>
+</div>
+</div>
+<p class="links">
+<a class="btn" href="https://github.com/well-noted/MASTOC-LLM" target="_blank" rel="noopener">github.com/well-noted/MASTOC-LLM</a>
+</p>
+</div>
+</article>

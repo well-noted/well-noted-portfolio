@@ -135,6 +135,40 @@ exports.startup = function() {
 		frame.focus();
 	});
 
+	// Light and dark themes. With no stored choice the page follows the system
+	// setting; the header button stores an explicit choice in localStorage
+	// (read early by the script in the head markup, so there is no flash).
+	var darkQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+	function isDark() {
+		var set = root.getAttribute("data-theme");
+		return set ? set === "dark" : !!(darkQuery && darkQuery.matches);
+	}
+	function paintToggle() {
+		var btn = document.querySelector(".theme-toggle");
+		if(!btn) {
+			return;
+		}
+		var next = isDark() ? "Light" : "Dark";
+		btn.querySelector(".tt-icon").textContent = isDark() ? "\u2600" : "\u263E";
+		btn.querySelector(".tt-label").textContent = next;
+		btn.setAttribute("aria-label", "Switch to " + next.toLowerCase() + " mode");
+	}
+	document.addEventListener("click", function(event) {
+		var btn = event.target.closest ? event.target.closest(".theme-toggle") : null;
+		if(!btn) {
+			return;
+		}
+		var choice = isDark() ? "light" : "dark";
+		root.setAttribute("data-theme", choice);
+		try { localStorage.setItem("folio-theme", choice); } catch(e) {}
+		paintToggle();
+	});
+	if(darkQuery && darkQuery.addEventListener) {
+		darkQuery.addEventListener("change", paintToggle);
+	}
+	setTimeout(paintToggle, 0);
+	$tw.hooks.addHook("th-page-refreshed", paintToggle);
+
 	// Open every "details" block while printing so the PDF shows the full text.
 	var reopened = [];
 	window.addEventListener("beforeprint", function() {

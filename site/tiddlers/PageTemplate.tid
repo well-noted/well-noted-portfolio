@@ -19,6 +19,7 @@ title: $:/core/ui/PageTemplate
 </a>
 </$list>
 </nav>
+<button class="theme-toggle" type="button" aria-live="polite"><span class="tt-icon" aria-hidden="true"></span><span class="tt-label"></span></button>
 </div>
 </header>
 
