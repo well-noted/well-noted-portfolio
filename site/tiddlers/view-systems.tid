@@ -45,7 +45,7 @@ nav-label: Systems
 <div class="project-art">
 <div class="logo-tile"><$image source="Logo/Logos" alt="Logos logo"/></div>
 <p class="tile-cap">Desktop app, written in Rust</p>
-<p class="chips"><span class="chip">v0.0.0</span><span class="chip">Under active development</span><span class="chip">Tested on Windows, Mac, and Linux</span></p>
+<p class="chips"><span class="chip">Preview v0.1.0</span><span class="chip">Windows supported</span><span class="chip">Linux and macOS tested</span></p>
 </div>
 <div class="project-body">
 <p class="eyebrow">Project 02</p>
@@ -58,14 +58,14 @@ nav-label: Systems
 <div class="rows">
 <div class="row">
 <p class="row-label">Response</p>
-<p class="row-text">Engineered Logos, an environment that reads and writes NetLogo's .nlogox format without loss and runs models on the real NetLogo engine, so a teaching model can grow into a research study without being rewritten, for exploratory socio-ecological simulations.<!-- Restore once the AI features are pushed: adding native AI-driven logic and modular agent behaviors. --></p>
+<p class="row-text">Engineered Logos, an environment that reads and writes NetLogo's .nlogox format without loss and runs models on the real NetLogo engine or on its own independent Rust engine that matches NetLogo's numbers, so a teaching model can grow into a research study without being rewritten, for exploratory socio-ecological simulations.<!-- Restore once the AI features are pushed: adding native AI-driven logic and modular agent behaviors. --></p>
 </div>
 <div class="row">
 <p class="row-label">Testing &amp; Iteration</p>
 <p class="row-text">Built through a rigorous development lifecycle featuring continuous validation, extensive testing of agent interaction networks, and proactive resolution of syntax edge cases.</p>
 </div>
 </div>
-<details class="more"><summary>What the README lists</summary><ul><li>Model screen with Interface, Info, and Code tabs, using NetLogo's own view rendering</li><li>Code editor with diagnostics, completion, and rename from NetLogo's compiler through a language server</li><li>Interface editing with a single undo history</li><li>Agent inspection, watches, and a Command Center</li><li>BehaviorSpace experiments run in parallel, with results as NetLogo-compatible tables or Parquet</li><li>Search and replace across code, Info, and widgets</li><li>Project files that list data, Python requirements, and secret names, with secrets kept in the OS credential store</li><li>Autosave every 30 seconds and crash restore</li><li>A command-line tool to run and check models without the app</li></ul><p>Requires NetLogo 7.0.4, installed separately. The README states that Logos is usable but under active development.</p></details>
+<details class="more"><summary>What the README lists</summary><ul><li>Runs NetLogo 7.0.4 models through a NetLogo bridge or through Logos's own engine, an independent Rust reimplementation of NetLogo 7.0.4 that needs neither NetLogo nor Java. The rule is the same seed, the same numbers as NetLogo 7.0.4, bit for bit, and 24 of 24 conformance models match</li><li>Machine-code compilation of hot procedures, and parallel BehaviorSpace runs</li><li>A 3D view with hover cards and run comparison, and a run recorder (GIF or MP4)</li><li>Export to NetLogo, or to one offline web page</li><li>Notebooks and a Files pane</li><li>Classroom experiments, assignment packages, and guided tours (Learn ABM units)</li><li>Data dictionaries and citations; landscapes, networks, and place models</li><li>Recorded and replayed language-model calls</li><li>Localization in five languages, experimental GPU diffusion, and a command-line tool</li></ul><p>Models stay NetLogo models and still open in NetLogo. NetLogo 7.0.4 is needed only for the NetLogo engine and for models the native engine cannot run; Logos finds it, or downloads its installer on a click. This is a preview with no stability promise. Windows is the supported platform; the Linux and macOS builds are tested but not yet supported releases. Speed: faster than NetLogo on many models and slower on some; final numbers are pending.</p></details>
 <p class="links">
 <a class="btn" href="https://github.com/well-noted/Logos" target="_blank" rel="noopener">github.com/well-noted/Logos</a>
 </p>
