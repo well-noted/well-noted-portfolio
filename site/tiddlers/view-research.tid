@@ -7,6 +7,13 @@ nav-label: ABM Research
 <h1 class="h-xl">Agent-Based Modeling <span class="soft">Research</span></h1>
 <p class="lead">Models of people, land, and weather, built on real places and published with their code and their results, including the ones that came out the wrong way.</p>
 <p class="register">Research register</p>
+<nav class="jump" aria-label="Jump to a model">
+<p class="jump-label">Jump to a model</p>
+<a href="#research/dust-bowl"><span>Dust Bowl</span><small>Morton County, Kansas</small></a>
+<a href="#research/corded-ware"><span>Corded Ware</span><small>Bohemia, 2900 to 2300 BCE</small></a>
+<a href="#research/heatwave-fires"><span>Heatwave Fires</span><small>British Columbia, 1941 and 2021</small></a>
+<a href="#research/mastoc-llm"><span>MASTOC-LLM</span><small>Language-model agents</small></a>
+</nav>
 </header>
 
 <section class="wrap research-intro">
