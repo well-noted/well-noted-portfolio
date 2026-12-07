@@ -37,8 +37,6 @@ nav-label: Overview
 <g aria-hidden="true">
 <circle class="g-dot" cx="500" cy="372" r="5"/>
 <circle class="g-dot" cx="504" cy="236" r="5"/>
-<circle class="g-dot" cx="180" cy="300" r="4"/>
-<circle class="g-dot" cx="350" cy="180" r="4"/>
 </g>
 <g class="g-core" aria-hidden="true">
 <circle cx="260" cy="245" r="38"/>
