@@ -305,9 +305,6 @@ main:focus { outline: none; }
 .door-b { grid-column: span 5; }
 .door-c { grid-column: span 7; }
 .door-d { grid-column: span 12; }
-.door-d { background: var(--band); color: var(--band-ink); border-color: var(--band); }
-.door-d .door-text { color: var(--band-muted); }
-.door-d .door-num, .door-d .door-go { color: var(--band-accent); -webkit-text-stroke-color: var(--band-accent); }
 .door-num {
 	font: 700 3.8rem/1 var(--display-font); color: transparent;
 	-webkit-text-stroke: 1.5px var(--accent); letter-spacing: -.03em;
