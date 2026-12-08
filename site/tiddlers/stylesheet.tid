@@ -247,6 +247,8 @@ main:focus { outline: none; }
 .jump a::after { content: "\2193"; grid-column: 3; grid-row: 1 / span 2; color: var(--accent); font-weight: 700; }
 .jump-all-label { margin-top: 1.1rem; }
 .globe .g-icon { fill: var(--ink); }
+.jump a span.badge { grid-column: 1; grid-row: 1 / span 2; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--paper); border: 1px solid var(--line-strong); display: grid; place-items: center; }
+.jump a span.badge img { width: 74%; height: 74%; object-fit: contain; display: block; }
 @media screen and (min-width: 1101px) { .research-intro { padding-bottom: 7.5rem; } }
 .jump a.jump-out::after { content: "\2197"; grid-column: 3; }
 .jump a:hover, .jump a:focus-visible { color: var(--accent); padding-left: .5rem; }
