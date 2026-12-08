@@ -15,7 +15,7 @@ nav-label: About
 <h2>How it was made</h2>
 <p>I built it with Claude, Anthropic's AI model, working from the portfolio draft I wrote. I set the structure and kept my own wording. Claude wrote the layout, styling, and navigation code, and I review the result before publishing. That is the same loop the <a href="#governance">governance rubric</a> describes: generate, check against source, and fix upstream when something fails.</p>
 <h2>Where to look next</h2>
-<p>The code behind each project is on <a href="https://github.com/well-noted" target="_blank" rel="noopener">GitHub</a>, and the media work is on <a href="https://www.youtube.com/@well-noted" target="_blank" rel="noopener">YouTube</a>, both under @well-noted.</p>
+<p>The code behind each project is on <a href="https://github.com/well-noted" target="_blank" rel="noopener">GitHub</a>, and the media work is on <a href="https://www.youtube.com/@well-noted" target="_blank" rel="noopener">YouTube</a>, both under @well-noted. The agent-based models I have released are in the <a href="https://www.comses.net/users/5554/#code" target="_blank" rel="noopener">CoMSES Model Library</a>.</p>
 </div>
 <aside class="aside-card" aria-label="Colophon">
 <h2>Colophon</h2>
