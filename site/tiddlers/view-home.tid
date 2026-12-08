@@ -132,6 +132,6 @@ nav-label: Overview
 </section>
 
 <section class="site-note wrap">
-<p><strong>You are reading a wiki.</strong>This site is a TiddlyWiki, the kind of knowledge base I build tools for. Each section is a view inside one tiddler, and the map above is its table of contents. It was built with Claude, working from my own draft.</p>
+<p><strong>You are reading a wiki.</strong>This site is a TiddlyWiki, the kind of knowledge base I build tools for. Each section is a view inside one tiddler, and the map above is its table of contents.</p>
 <a class="btn btn-ghost" href="#about">How this site was made</a>
 </section>
