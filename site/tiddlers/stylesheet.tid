@@ -712,13 +712,9 @@ main:focus { outline: none; }
 .doc-card { border: 1px solid var(--line); border-radius: 18px; padding: 1.3rem 1.4rem; background: var(--paper); }
 .doc-card.wide { grid-column: 1 / -1; }
 .doc-card { display: flow-root; }
-.doc-pic { position: relative; float: left; width: 4.4rem; height: 4.4rem; margin: .15rem 1.3rem .6rem .2rem; }
+.doc-pic { float: right; width: 4.2rem; height: 4.2rem; margin: .1rem 0 .6rem 1.2rem; }
+.doc-card p.doc-n { margin: 0 0 .4rem; font: 700 2.7rem/1 var(--display-font); letter-spacing: -.03em; color: transparent; -webkit-text-stroke: 1.5px var(--accent); }
 .doc-icon { display: block; width: 100%; height: 100%; color: var(--accent-2); fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
-.doc-pic .num {
-	position: absolute; right: -.6rem; bottom: -.35rem; min-width: 1.9rem; height: 1.9rem; padding-inline: .3rem;
-	display: grid; place-items: center; border-radius: 999px; border: 2px solid var(--paper);
-	background: var(--accent); color: var(--accent-ink); font: 700 1.05rem/1 var(--mono);
-}
 .doc-icon .f { fill: color-mix(in srgb, var(--accent-2) 16%, transparent); }
 .doc-icon circle[fill] { stroke: none; }
 .doc-card > strong { display: block; font-family: var(--display-font); font-size: 1.2rem; line-height: 1.25; margin-bottom: .5rem; }
