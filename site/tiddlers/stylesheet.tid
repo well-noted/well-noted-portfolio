@@ -246,7 +246,7 @@ main:focus { outline: none; }
 .jump a small { grid-column: 2; font: 500 .74rem var(--mono); color: var(--muted); }
 .jump a::after { content: "\2193"; grid-column: 3; grid-row: 1 / span 2; color: var(--accent); font-weight: 700; }
 .jump-all-label { margin-top: 1.1rem; }
-.jump a.jump-out span, .jump a.jump-out small { grid-column: 1 / span 2; }
+.globe .g-icon { fill: var(--ink); }
 @media screen and (min-width: 1101px) { .research-intro { padding-bottom: 7.5rem; } }
 .jump a.jump-out::after { content: "\2197"; grid-column: 3; }
 .jump a:hover, .jump a:focus-visible { color: var(--accent); padding-left: .5rem; }
