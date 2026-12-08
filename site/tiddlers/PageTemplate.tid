@@ -2,7 +2,7 @@ title: $:/core/ui/PageTemplate
 
 \import [all[shadows+tiddlers]tag[$:/tags/Macro]!has[draft.of]]
 \whitespace trim
-<$let view={{{ [[$:/state/folio/view]get[text]] :else[[home]] }}} viewTitle={{{ [<view>addprefix[View/]is[tiddler]] :else[[View/home]] }}}>
+<$let view={{{ [[$:/state/folio/view]get[text]] :else[[home]] }}} viewTitle={{{ [<view>addprefix[View/]is[tiddler]] :else[[View/home]] }}} parent={{{ [<view>addprefix[View/]get[nav-parent]] }}}>
 
 <a class="skip-link" href="#main">Skip to content</a>
 
@@ -14,7 +14,7 @@ title: $:/core/ui/PageTemplate
 </a>
 <nav class="site-nav" aria-label="Sections">
 <$list filter="[list[$:/folio/Views]]" variable="id">
-<a class={{{ [<id>match<view>then[nav-link is-active]else[nav-link]] }}} href={{{ [<id>addprefix[#]] }}} aria-current={{{ [<id>match<view>then[page]else[false]] }}}>
+<a class={{{ [<id>match<view>then[nav-link is-active]] :else[<id>match<parent>then[nav-link is-active]] :else[[nav-link]] }}} href={{{ [<id>addprefix[#]] }}} aria-current={{{ [<id>match<view>then[page]] :else[<id>match<parent>then[page]] :else[[false]] }}}>
 <$text text={{{ [[View/]addsuffix<id>get[nav-label]] }}}/>
 </a>
 </$list>

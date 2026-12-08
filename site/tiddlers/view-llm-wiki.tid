@@ -1,0 +1,77 @@
+title: View/llm-wiki
+nav-label: LLM wiki
+nav-parent: about
+
+\parsermode inline
+<header class="page-head wrap">
+<p class="eyebrow"><a href="#about">About</a> / LLM wikis</p>
+<h1 class="h-xl">A knowledge base <span class="soft">written by a person and agents together</span></h1>
+<p class="lead">Where the idea comes from, and why I build it in TiddlyWiki and not in a folder of markdown files.</p>
+</header>
+
+<div class="doc wrap">
+<section>
+<h2>Where the idea comes from</h2>
+<p>On April 4, 2026, Andrej Karpathy published a gist titled <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener">LLM Wiki</a> (the file is <code>llm-wiki.md</code>). It describes a pattern in which an LLM maintains a wiki step by step as new sources arrive, so that knowledge accumulates and is not re-derived from the source documents on every question. The gist names three layers:</p>
+<div class="doc-grid g3">
+<div class="doc-card"><p class="kicker">Layer 1</p><strong>Raw sources</strong><p>&ldquo;Your curated collection of source documents. Articles, papers, images, data files. These are immutable &mdash; the LLM reads from them but never modifies them.&rdquo;</p></div>
+<div class="doc-card"><p class="kicker">Layer 2</p><strong>The wiki</strong><p>&ldquo;A directory of LLM-generated markdown files. Summaries, entity pages, concept pages, comparisons, an overview, a synthesis.&rdquo;</p></div>
+<div class="doc-card"><p class="kicker">Layer 3</p><strong>The schema</strong><p>&ldquo;A document (e.g. CLAUDE.md for Claude Code or AGENTS.md for Codex) that tells the LLM how the wiki is structured, what the conventions are, and what workflows to follow.&rdquo;</p></div>
+</div>
+<p>It also describes two special files. <code>index.md</code> is &ldquo;a catalog of everything in the wiki &mdash; each page listed with a link, a one-line summary, and optionally metadata like date or source count.&rdquo; <code>log.md</code> is &ldquo;an append-only record of what happened and when &mdash; ingests, queries, lint passes.&rdquo; Karpathy describes working with the LLM agent open on one side and Obsidian open on the other, and uses Obsidian&rsquo;s graph view to see which pages are hubs and which are orphans.</p>
+</section>
+<section>
+<h2>Adapting the pattern to TiddlyWiki</h2>
+<p>The TiddlyWiki community forum (Talk TW) has threads where members, me among them, try to apply the pattern in TiddlyWiki, such as <a href="https://talk.tiddlywiki.org/t/continuing-to-ride-the-karpathy-wave/15267/5" target="_blank" rel="noopener">Continuing to ride the Karpathy wave</a>. My approach takes the Obsidian and markdown system the gist describes and modifies it to use the philosophy and design of TiddlyWiki.</p>
+<blockquote class="doc-quote"><p>The TiddlyWiki documentation states that philosophy in <a href="https://tiddlywiki.com/#Philosophy%20of%20Tiddlers" target="_blank" rel="noopener">Philosophy of Tiddlers</a>: &ldquo;we maximise the possibilities for re-use by slicing information up into the smallest semantically meaningful units with rich modelling of relationships between them. Then we use aggregation and composition to weave the fragments together to present narrative stories.&rdquo; The same page says TiddlyWiki &ldquo;aspires to provide an algebra for tiddlers, a concise way of expressing and exploring the relationships between items of information.&rdquo;</p></blockquote>
+<p>Three features of that design matter most for a knowledge base shared by a person and agents: fields and filters, transclusion, and delivery as a single file. The table shows how each part of the pattern maps to them.</p>
+<div class="doc-table"><table>
+<thead><tr><th>Part of the pattern</th><th>In the gist (Obsidian and markdown)</th><th>In TiddlyWiki</th></tr></thead>
+<tbody>
+<tr><th scope="row">Page</th><td>A markdown file in a folder</td><td>A tiddler: text plus named fields such as tags, type and stable identifiers</td></tr>
+<tr><th scope="row">Index</th><td><code>index.md</code>, a catalog file the LLM keeps current</td><td>A filter over tags and fields, evaluated when the page is shown, so no catalog file has to be rewritten</td></tr>
+<tr><th scope="row">Log</th><td><code>log.md</code>, an append-only file</td><td>Created and modified timestamps on every tiddler, and journal tiddlers for dated entries</td></tr>
+<tr><th scope="row">Schema</th><td>One document such as CLAUDE.md</td><td>Tiddlers that state the conventions, which an agent can read like any other page</td></tr>
+<tr><th scope="row">Links and graph</th><td>Wiki links and Obsidian&rsquo;s graph view</td><td>Links, backlinks and transclusion, which shows the same passage inside many pages</td></tr>
+<tr><th scope="row">Raw sources</th><td>Immutable files</td><td>Files kept outside the wiki and referenced by address</td></tr>
+<tr><th scope="row">Delivery</th><td>A folder of files opened in Obsidian</td><td>One HTML file, or a server</td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2>Why TiddlyWiki suits the pattern</h2>
+<p>The pattern in the gist does not depend on a particular tool. The gist uses Obsidian as its example, and the same three layers could be built on other platforms. My position is that the design of TiddlyWiki fits the goals of the pattern more closely than a folder of markdown files does, and that it works better for the person and the agents who share the wiki. The argument has seven parts.</p>
+<div class="doc-grid g2 parts">
+<div class="doc-card"><p class="kicker">1</p><strong>The gist&rsquo;s stated problem is bookkeeping</strong><p>It says the tedious part of maintaining a knowledge base &ldquo;is not the reading or the thinking &mdash; it&rsquo;s the bookkeeping&rdquo;, and it assigns that work to the LLM. In a folder of markdown files, much of the bookkeeping is writing: the agent rewrites <code>index.md</code> after each ingest, updates cross-references by hand, and runs lint passes to find orphans and stale links.</p><p>In TiddlyWiki, an index is a filter, backlinks are computed, and a repeated passage is transcluded from one place. These kinds of bookkeeping become queries that are evaluated when a page is shown. An agent has fewer files to edit on each ingest, and a person reviewing its work has fewer changes to check.</p></div>
+<div class="doc-card"><p class="kicker">2</p><strong>The unit of the wiki is small and addressable</strong><p>A tiddler holds one idea, claim or source, and has its own title. An agent can read or change one claim without rewriting a page around it, and the same claim can appear in an analysis, on a source&rsquo;s page and in a summary without being copied. A file in a folder is a larger unit, so changes touch more text.</p></div>
+<div class="doc-card"><p class="kicker">3</p><strong>Metadata is part of the unit</strong><p>Fields hold identifiers, status and provenance next to the text, and filters ask questions about them in one query language that both the person and the agent can use. A filter such as <code>[tag[Claim]field:status[pending]sort[created]]</code> lists the pending claims, and a template can transclude each one into a single block of text, so an agent can assemble the context for a task from the wiki itself.</p></div>
+<div class="doc-card"><p class="kicker">4</p><strong>The wiki is its own viewer</strong><p>The gist describes the agent working in one window and Obsidian in another. A TiddlyWiki is the interface as well as the store, so the generated lists, the transcluded passages and the linked sources that the person reads are the same ones the agent maintains. It can be delivered as one HTML file, which a recipient can open without installing anything.</p></div>
+<div class="doc-card"><p class="kicker">5</p><strong>Agents can work on it without a desktop application</strong><p>Obsidian&rsquo;s official command-line tool, introduced in version 1.12 in February 2026, requires the Obsidian application to be running. TiddlyWiki running on its Node.js server provides a documented HTTP API, so an agent on the same machine or a remote host can read, create and update tiddlers with ordinary requests while no desktop application is open.</p><p>This applies to the server configuration and not to a single HTML file. The server must also be set up with credentials and permissions, because the interface restricts what an unauthorized request can read.</p></div>
+<div class="doc-card"><p class="kicker">6</p><strong>The wiki can extend itself</strong><p>In TiddlyWiki the templates, styles, settings and macros are tiddlers, in the same form as the content. An agent with write access can therefore add a view, a macro or a review list, and two plugins I use, Notebooks and Milieu, were built this way. The same property means that an agent with write access to system tiddlers can change how the wiki behaves, so that access should be given deliberately.</p></div>
+<div class="doc-card wide"><p class="kicker">7</p><strong>Interface concepts are data too</strong><p>TiddlyWiki keeps the list of open tiddlers in a tiddler named <code><$text text="$:/StoryList"/></code> and the record of navigation in one named <code><$text text="$:/HistoryList"/></code>, and the page layout reads both through its navigator. Setting <code><$text text="$:/StoryList"/></code> to a list of titles opens those tiddlers.</p><p>My argument is that the significance of these two tiddlers goes beyond an agent being able to change them. They show an interface concept represented as editable wiki data and interpreted by editable wiki machinery, and an agent can develop new concepts with the same status. The knowledge and much of the machinery through which a reader meets it are in one addressable medium, where notes, state, templates and behavior can all be inspected and revised.</p><p>Obsidian also stores its configuration as files in the vault. The difference is that the behavior is interpreted by the application&rsquo;s compiled code, which a note cannot change. Here, &ldquo;better&rdquo; means better suited to one experiment, which is letting a wiki evolve its own interface language.</p></div>
+</div>
+</section>
+<section>
+<h2>What an agent could build</h2>
+<p>The table lists mechanisms that an AI agent working in an LLM wiki could build by changing the wiki&rsquo;s core files, so that the wiki displays information to its users in dynamic ways. They are proposals for what an agent could build, and none of them exists yet.</p>
+<div class="doc-table"><table>
+<thead><tr><th>Mechanism</th><th>What it represents</th><th>What changes for the user</th></tr></thead>
+<tbody>
+<tr><th scope="row">Branching history</th><td>Forks, returns, abandoned paths and reunions</td><td>Exploration becomes a structure that can be revisited, and a reader does not have to retrace a sequence</td></tr>
+<tr><th scope="row">History of intentions</th><td>Navigation grouped around questions, with declared intent and explicitly marked agent hypotheses</td><td>&ldquo;Return to investigating this question&rdquo; becomes a navigation operation</td></tr>
+<tr><th scope="row">Relational story</th><td>Notes connected by roles such as evidence, objection, example and unresolved dependency</td><td>The main reading space expresses an argument or investigation</td></tr>
+<tr><th scope="row">Multiple perspectives</th><td>Different arrangements and interpretations of the same material</td><td>A reader can move between conceptual frames and keep their place</td></tr>
+<tr><th scope="row">History of transformations</th><td>Changes to content, to the interface and to the rules that interpret them</td><td>A reader can revisit how a thought appeared under an earlier version of the environment</td></tr>
+</tbody></table></div>
+<div class="doc-grid g2">
+<div class="doc-card"><strong>Obsidian&rsquo;s strengths</strong><p>Obsidian has strengths that a TiddlyWiki does not replicate. Its graph view shows the shape of a wiki at a glance, its files are plain markdown that any tool can read, and it has a large community and many plugins. It also offers typed properties, embeds and an official command-line tool, so the differences are a matter of how much of this is built into the core design.</p></div>
+<div class="doc-card"><strong>TiddlyWiki&rsquo;s costs</strong><p>TiddlyWiki has costs as well. Its wikitext is less portable than markdown, and a single file grows with its content. TiddlyWiki is not limited to a single file, though. It can also run on a server or be hosted on a web page, and my position is that plugins that people and agents design together can address the remaining costs.</p></div>
+</div>
+</section>
+<section>
+<h2>Research question</h2>
+<blockquote class="doc-big"><p>Can a wiki develop new forms of interaction through sustained collaboration between its users and agents, and make those forms inspectable, revisable and transferable to other people?</p></blockquote>
+<p>My position is that this goes beyond personalization, and that it treats TiddlyWiki as a medium for developing new kinds of knowledge environment. The proposals in the table above are candidate forms to test. None has been built or tested yet.</p>
+<p class="doc-back"><a class="btn btn-ghost" href="#about">Back to About</a></p>
+</section>
+
+</div>

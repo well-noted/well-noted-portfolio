@@ -12,8 +12,10 @@ nav-label: About
 <div>
 <h2>What it is</h2>
 <p>This portfolio is a TiddlyWiki, the kind of knowledge base I build tools for. The whole site is one HTML file. Each section is a view inside a single tiddler: the header, the map on the overview page, and the previous and next links at the bottom of every page all change that view by setting one state tiddler. Because the links are ordinary anchors, the back button and shared URLs work.</p>
-<h2>How it was made</h2>
-<p>I built it with Claude, Anthropic's AI model, working from the portfolio draft I wrote. I set the structure and kept my own wording. Claude wrote the layout, styling, and navigation code, and I review the result before publishing. That is the same loop the <a href="#governance">governance rubric</a> describes: generate, check against source, and fix upstream when something fails.</p>
+<h2>On LLM wikis</h2>
+<p>In April 2026 Andrej Karpathy described a pattern in which an LLM maintains a wiki as new sources arrive, so that knowledge accumulates and is not re-derived from the documents on every question. His example uses Obsidian and a folder of markdown files. I think TiddlyWiki fits the pattern more closely: its pages are small, addressable tiddlers with fields, an index can be a filter and not a file the agent has to rewrite, and the wiki is its own viewer. An agent with write access can even extend the wiki's own interface, because the templates and settings are tiddlers too.</p>
+<p>My research question is whether a wiki can develop new forms of interaction through sustained work between its users and agents, in ways that stay inspectable, revisable, and transferable to other people.</p>
+<p><a class="btn btn-ghost" href="#llm-wiki">More info</a></p>
 <h2>Where to look next</h2>
 <p>The code behind each project is on <a href="https://github.com/well-noted" target="_blank" rel="noopener">GitHub</a>, and the media work is on <a href="https://www.youtube.com/@well-noted" target="_blank" rel="noopener">YouTube</a>, both under @well-noted. The agent-based models I have released are in the <a href="https://www.comses.net/users/5554/#code" target="_blank" rel="noopener">CoMSES Model Library</a>.</p>
 </div>

@@ -23,9 +23,11 @@ var STATE = "$:/state/folio/view",
 	LIST = "$:/folio/Views",
 	SITE = "Thomas E. Tuoti";
 
-// "print" is a hidden view that stacks every section for printing and PDF export.
+// Every tiddler called "View/x" is a view. Those not in the list (for example "print", which
+// stacks every section for printing, and "llm-wiki", reached from a link on the About page)
+// have no entry in the header.
 function views() {
-	return $tw.wiki.getTiddlerList(LIST).concat(["print"]);
+	return $tw.wiki.getTiddlerList(LIST).concat($tw.wiki.filterTiddlers("[prefix[View/]removeprefix[View/]]"));
 }
 
 function parseHash() {

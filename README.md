@@ -17,7 +17,7 @@ The work is presented in registers matched to the audience for each piece.
 | **Institutional** | Academic | An analysis and presentation package built for the directors of ASU's College of Global Futures from a recorded AI panel, including how provisional results were labeled and how claims and attributions were checked. Also PuppetStudio, the open-source tool that produced the animated clips. No panel content is reproduced on the site. |
 | **Media** | Playful, same quality gates | Two music videos made with AI tools, and the workflow and standards behind them. |
 | **Governance** | Editorial standards | The review rubric used to decide whether AI-generated work is good enough to share: factual and contextual rigor, structural integrity, institutional tone, and fixing problems upstream in the system. |
-| **About** | | What the portfolio is, how it was made, and how navigation works. |
+| **About** | | What the portfolio is, how navigation works, and a short note on LLM wikis with a "More info" link to a longer page (reachable only from that link) on why TiddlyWiki suits the pattern. |
 
 ## Related repositories
 
