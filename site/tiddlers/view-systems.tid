@@ -75,8 +75,8 @@ nav-label: Systems
 <div class="wrap">
 <figure class="shot">
 <div class="shot-bar"><i></i><i></i><i></i><span>Logos</span></div>
-<img src="https://raw.githubusercontent.com/well-noted/Logos/main/docs/images/logos-app-aa4.png" alt="Screenshot of the Logos desktop app running a model"/>
-<figcaption>The Logos app running AA4-Combined, a modified Artificial Anasazi model.</figcaption>
+<img src="https://raw.githubusercontent.com/well-noted/Logos/main/docs/media/main-window.png" alt="Screenshot of the Logos desktop app running a model"/>
+<figcaption>The Logos app running AA4-Combined, a modified Artificial Anasazi model, after about 200 simulated years on the native engine.</figcaption>
 </figure>
 </div>
 
