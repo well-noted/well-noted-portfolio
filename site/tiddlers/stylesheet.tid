@@ -242,9 +242,9 @@ main:focus { outline: none; }
 .globe .g-net path { fill: none; stroke: var(--accent-2); stroke-width: 1.2; }
 .globe .g-net circle { fill: var(--accent-2); stroke: var(--paper); stroke-width: 1; }
 .globe .g-net circle.g-pin { fill: var(--accent); }
-.globe .g-die rect { fill: none; stroke: var(--accent-2); stroke-width: 1.6; }
-.globe .g-die circle { fill: var(--accent-2); }
-.globe .g-die circle.g-pin { fill: var(--accent); stroke: none; }
+.globe .g-die path { fill: var(--line-strong); stroke: var(--line-strong); stroke-width: 1; stroke-linejoin: round; }
+.globe .g-die path.g-edge { fill: none; stroke: var(--paper); stroke-width: 1.2; }
+.globe .g-die circle { fill: var(--paper); }
 .jump a span { grid-column: 2; font-family: var(--display-font); font-size: 1.15rem; font-weight: 600; line-height: 1.25; }
 .jump a small { grid-column: 2; font: 500 .74rem var(--mono); color: var(--muted); }
 .jump a::after { content: "\2193"; grid-column: 3; grid-row: 1 / span 2; color: var(--accent); font-weight: 700; }
