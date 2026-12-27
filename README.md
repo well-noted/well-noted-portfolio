@@ -13,7 +13,7 @@ The work is presented in registers matched to the audience for each piece.
 | Section | Register | What it shows |
 | --- | --- | --- |
 | **Systems** | Technical | WikiSage, an open-source plugin that connects OpenAI, Anthropic, Gemini, and local models to a TiddlyWiki, and Logos, a desktop environment for agent-based modeling (tested on Windows, Mac, and Linux). Also in the workshop: NoteStreams (my package name for all of my TiddlyWiki plugins), BatchWise, and SleepWell. |
-| **ABM Research** | Research | Three agent-based models built on real places and published studies (the Dust Bowl in Morton County, Kansas; Corded Ware lineages in Bohemia; the 1941 and 2021 heatwave fires in British Columbia), each with a repository and a project page, and MASTOC-LLM, a branch of generative agent-based modeling in which language models play the agents. |
+| **ABM Research** | Research | Four agent-based models built on published studies (the Dust Bowl in Morton County, Kansas; Corded Ware lineages in Bohemia; the 1941 and 2021 heatwave fires in British Columbia; and PAT-4-T, a game theory model of cooperation between households), each with a repository and a project page, and MASTOC-LLM, a branch of generative agent-based modeling in which language models play the agents. |
 | **Institutional** | Academic | An analysis and presentation package built for the directors of ASU's College of Global Futures from a recorded AI panel, including how provisional results were labeled and how claims and attributions were checked. Also PuppetStudio, the open-source tool that produced the animated clips. No panel content is reproduced on the site. |
 | **Media** | Playful, same quality gates | Two music videos made with AI tools, and the workflow and standards behind them. |
 | **Governance** | Editorial standards | The review rubric used to decide whether AI-generated work is good enough to share: factual and contextual rigor, structural integrity, institutional tone, and fixing problems upstream in the system. |
@@ -28,6 +28,7 @@ The work is presented in registers matched to the audience for each piece.
 - [PuppetStudio](https://github.com/well-noted/PuppetStudio): captioned, animated clips from recorded conversations
 - [MASTOC-LLM](https://github.com/well-noted/MASTOC-LLM): LLM agents in an agent-based commons model
 - [dust-bowl-abm](https://github.com/well-noted/dust-bowl-abm) ([page](https://well-noted.github.io/dust-bowl-abm/)), [corded-ware-abm](https://github.com/well-noted/corded-ware-abm) ([page](https://well-noted.github.io/corded-ware-abm/)), and [heatwave-fires-abm](https://github.com/well-noted/heatwave-fires-abm) ([page](https://well-noted.github.io/heatwave-fires-abm/)): agent-based models on real places
+- [pat-4-t-abm](https://github.com/well-noted/pat-4-t-abm) ([page](https://well-noted.github.io/pat-4-t-abm/)): a game theory model of cooperation between households
 
 Videos are on [YouTube @well-noted](https://www.youtube.com/@well-noted).
 
