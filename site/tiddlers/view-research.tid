@@ -82,6 +82,7 @@ nav-label: ABM Research
 <p class="links">
 <a class="btn" href="https://well-noted.github.io/corded-ware-abm/" target="_blank" rel="noopener">Project page</a>
 <a class="btn btn-ghost" href="https://github.com/well-noted/corded-ware-abm" target="_blank" rel="noopener">github.com/well-noted/corded-ware-abm</a>
+<a class="btn btn-ghost" href="https://www.comses.net/codebases/324610c8-6a32-4d96-9f02-1e34b9b313a8/releases/1.0.0/" target="_blank" rel="noopener">Peer-reviewed release on CoMSES</a>
 </p>
 </div>
 </article>
